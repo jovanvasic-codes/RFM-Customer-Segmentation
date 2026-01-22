@@ -1,6 +1,6 @@
 # RFM Segmentacija kupaca i analitika podataka 📊
 
-Ovaj repozitorijum sadrži pipeline za segmentaciju kupaca, razvijen u okviru diplomskog rada na **Fakultetu organizacionih nauka (FON)**. Projekat prevazilazi standardne RFM heuristike i fokusira se na identifikaciju prirodnih segmenata u podacima kroz poređenje 128 različitih modela klasterizacije.
+Ovaj repozitorijum sadrži pipeline za segmentaciju kupaca, razvijen kao deo projekta za diplomski rad na Fakultetu organizacionih nauka. U projektu se ne koriste samo standardne RFM heuristike vec i identifikacija prirodnih segmenata u podacima kroz poređenje 128 različitih modela klasterizacije.
 
 ## 🚀 Ključne karakteristike projekta
 * **Sveobuhvatno poređenje modela:** Testirano 128 konfiguracija klasterizacije (K-Means vs. Agglomerative) kroz 64 jedinstvene varijacije RFM varijabli.
