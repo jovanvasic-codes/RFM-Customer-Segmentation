@@ -1,10 +1,9 @@
-# RFM Segmentacija kupaca i napredna analitika podataka 📊
+# RFM Segmentacija kupaca i analitika podataka 📊
 
-Ovaj repozitorijum sadrži kompletan analitički pipeline za granularnu segmentaciju kupaca, razvijen u okviru diplomskog rada na **Fakultetu organizacionih nauka (FON)**. Projekat prevazilazi standardne RFM heuristike i fokusira se na identifikaciju prirodnih segmenata u podacima kroz poređenje 128 različitih modela klasterizacije.
+Ovaj repozitorijum sadrži pipeline za segmentaciju kupaca, razvijen u okviru diplomskog rada na **Fakultetu organizacionih nauka (FON)**. Projekat prevazilazi standardne RFM heuristike i fokusira se na identifikaciju prirodnih segmenata u podacima kroz poređenje 128 različitih modela klasterizacije.
 
 ## 🚀 Ključne karakteristike projekta
 * **Sveobuhvatno poređenje modela:** Testirano 128 konfiguracija klasterizacije (K-Means vs. Agglomerative) kroz 64 jedinstvene varijacije RFM varijabli.
-* **Prilagođene metrike:** Uvedena varijabla "Weighted Revenue" (eksponencijalno vremensko opadanje) kako bi se dala veća težina novijim transakcijama, prateći logiku Recency metrike.
 * **Granularna dekonstrukcija:** Uspešna dekonstrukcija standardnog "Champions" segmenta (iz 5x5x5 modela) na 6 nivoa vrednosti, omogućavajući hiper-personalizovano targetiranje.
 * **Evaluacija zasnovana na metrikama:** Optimizacija modela izvršena primenom Silhouette koeficijenta i Davies-Bouldin indeksa (DBI).
 
